@@ -1,0 +1,3 @@
+# Add migration patches here, one per line.
+# Example:
+# anoop_starter_app.patches.v1_0.add_custom_fields

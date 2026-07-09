@@ -1,0 +1,4 @@
+recursive-include anoop_starter_app *.py *.json *.js *.css *.html *.md *.txt
+recursive-include anoop_starter_app/public *
+recursive-include anoop_starter_app/templates *
+recursive-include anoop_starter_app/www *

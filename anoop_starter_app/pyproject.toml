@@ -1,0 +1,22 @@
+[project]
+name = "anoop_starter_app"
+authors = [
+    { name = "Anoop", email = "saintanoop@gmail.com" }
+]
+description = "Minimal Frappe custom app shell"
+readme = "README.md"
+requires-python = ">=3.10"
+dynamic = ["version"]
+license = { text = "MIT" }
+classifiers = [
+    "Framework :: Frappe",
+    "Programming Language :: Python :: 3",
+]
+dependencies = []
+
+[build-system]
+requires = ["flit_core >=3.4,<4"]
+build-backend = "flit_core.buildapi"
+
+[tool.flit.module]
+name = "anoop_starter_app"
